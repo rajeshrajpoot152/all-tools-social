@@ -1,0 +1,178 @@
+ALL TOOLS SOCIAL
+Last updated: 2026-12-04
+
+START HERE
+Read this file first, then root AGENTS.md, the selected brand's AGENTS.md,
+the relevant dated MARKETING_MASTER_CONTEXT.md and the matching shared skills.
+Check the existing files and campaign status before preparing or scheduling work.
+
+CURRENT MARKETING STATUS
+
+- AnyOnlineTools Pinterest has a dated scheduling record in
+  social anyonlinetools/marketing-data/2026-12-03/pinterest-final-30/MONTHLY_PLAN.md.
+  Its earlier plan is planning history. Check the live account and existing
+  draft before any further authorized scheduling.
+- CTR Checker Pinterest was reset at the user's request. Keep all current
+  design PNGs in the brand campaign's pinterest/pins folder. Review one full
+  infographic at a time in chat. All 30 artwork drafts use the centered logo and matching navy header and footer.
+- Keep each brand's search exports and source context in its dated snapshot.
+  Track publish dates and board verification in the brand campaign. An
+  undated campaign can use the snapshot's channel folder while under review.
+  Keep superseded creative and previews in that campaign's archive.
+
+SKILL SELECTION
+
+For a marketing post, start with campaign planning, the channel workflow,
+brand design, and editorial QA. Select the targeted SEO skill for the specific
+question and use Luzikov SEO when its workflow fits the review. Use UI Design
+for website or app UI work. Keep the Workspace and Social SDK skills
+available for projects that need those integrations. The current campaign
+workflow is covered by the existing skills in AGENTS.md.
+
+BRANDS
+AnyOnlineTools, CompressImageSize, CTRChecker, DeleteEXIF, GrowAutoAI and
+MergePDFFilesFree. GrowAutoAI is the main brand and has its own workspace.
+Use each website's own logo, style, claims, data, links and social accounts.
+Reuse workflows and approved strategic themes across brands. Write and design
+each execution from that brand's verified evidence and actual product.
+Keep brand assets, raw data and campaign work inside the owning brand folder.
+
+DATES AND INPUTS
+marketing-data/YYYY-MM-DD/ holds a dated source snapshot. Preserve source names,
+and record the source and reporting range. Use it for Search Console, Bing,
+Yandex, keyword research, website improvements and feature-release notes.
+Add snapshots whenever received, including weekly, fortnightly or monthly.
+Keep prior snapshots. Use the relevant snapshot and record the date in the plan.
+Use marketing-data/YYYY-MM-DD/<platform>/ for each campaign start date.
+Record actual post dates and times in the calendar. Default to Asia/Kolkata
+unless the account or brief supplies another timezone.
+
+CHANNELS
+linkedin, pinterest, facebook, dev-to, medium, reddit, quora, producthunt,
+instagram, youtube, x. All have a workspace. Pinterest is the current
+automation scope. Activate another channel when explicitly requested.
+Current next phase is Pinterest creative, one brand and dated campaign at a time.
+
+IMPORTANT — MATCH THE BOARD TO THE TOOL
+
+Before preparing a social post, map its website, exact tool, and reader task to
+the right destination on that platform. On Pinterest, choose an existing board
+whose title, description, topic, and language match the Pin. Check it on the
+correct brand account. A thumbnail readability Pin belongs on a board about
+video thumbnails or creator workflows, where that board exists. Its link
+should open the thumbnail checker used in the Pin.
+
+Record the brand, exact tool URL, platform, verified account, board name and
+URL or ID, audience intent, and locale in the brand's campaign plan. Mark board
+suggestions as proposed until verified. For platforms without boards, match the
+post to the relevant category, topic, or community and check its rules. Review
+shared board or community participation rules before posting there.
+
+Make the post useful on its own with a specific tip, worked example, or tool
+demonstration. Keep the brand and affiliation clear and let the example lead.
+Use a natural title and description, a destination that delivers on the post,
+and original copy and artwork for each placement. Follow the platform's rules
+on repeat content, links, and authorized scheduling. Pinterest scheduling and
+publishing require the user's authorization.
+
+Pinterest references:
+- https://policy.pinterest.com/en/community-guidelines#section-spam
+- https://business.pinterest.com/blog/how-to-build-audience-pinterest/
+
+STANDARD WORKFLOW FOR EVERY WEBSITE AND TOOL
+
+1. Confirm the product and evidence. Open the live site and the exact tool or
+   landing page for the work. Read the supplied files and dated brand context.
+   Check the feature with a representative input when demonstrating its behavior
+   and verify the output. Record what was checked and any evidence that could
+   not be verified.
+
+2. Use the matching skills from AGENTS.md. Cover product and audience research,
+   SEO and E-E-A-T, campaign planning, platform copy, brand design and editorial
+   QA. Use spreadsheet analysis for source exports, charting for meaningful
+   comparisons and ImageGen for illustrations that make the product clearer.
+
+3. Tie each piece to one user task. Choose the hook and destination from the
+   actual product, audience intent and evidence. Build the main visual around
+   the real page, control, input and result, or a clearly labeled worked example.
+   Use a supporting image only when it helps explain what the tool does.
+
+4. Check the numbers and copy. Keep the source, reporting window and metric
+   definitions with the findings. Match chart scales, dates and denominators.
+   Label example data and projections. Keep search-engine metrics and social
+   results on their own reporting bases. Write original copy that the landing
+   page delivers on.
+
+5. Review the creative. Use the owning brand's original transparent logo
+   directly on the design, with its proportions intact. At full size and feed
+   size, check type, contrast, crop, product accuracy, rights and originality.
+   Follow the platform's sizing and image disclosure guidance.
+
+6. Review and release. For Pinterest, present one Pin at a time in chat for
+   review, with its title, description, alt text and exact destination. Record
+   feedback in the brand campaign and apply it before continuing the series.
+   Schedule or publish only with the user's authorization.
+
+CONTENT AND REVIEW
+Prepare platform-specific hooks, captions, image prompts, alt text or video
+scripts, destinations and schedule fields as relevant. Use authentic product
+views, firsthand examples and original, natural writing. Show verified
+features and results. Use only owned or appropriately licensed creative.
+Keep third-party marks and names out of campaign creative. Follow required
+synthetic-media disclosures and describe illustrative media accurately.
+Check originality across prior posts and sites, exact brand and link, rights,
+format, mobile readability and current channel rules. Use people-first SEO,
+E-E-A-T and the AdSense readiness review for website work.
+
+MARKETING RESOURCE REGISTER
+
+Keep all user-supplied sources here. Use the project skill index in AGENTS.md
+for installed skill files. Select resources by the website, tool, and campaign.
+
+Content, search, and design
+- https://github.com/kylewhirl/codex-seo — Local SEO skills for search intent,
+  content, technical SEO, images, schema, and site planning.
+- https://github.com/Luzikov/codex-seo-skill — Local SEO audit skill for a
+  live page, site, or codebase review.
+- https://github.com/hursh-shah/codex-design-skill — Local UI design skill for
+  website and app interfaces. Use the workspace brand design and platform
+  editorial skills for social artwork and Pins.
+
+Tools for specific projects
+- https://github.com/googleworkspace/cli — Local Drive, Docs, Sheets, and
+  shared skills for campaign documents and spreadsheets when live Workspace
+  access is needed and authorized.
+- https://github.com/opencoredev/social-sdk — Local integration skill for
+  building an authorized social API integration into an application.
+- https://github.com/ayrshare/social-media-api — SDK reference for evaluating
+  a managed publishing or analytics integration when requested.
+
+Discovery references
+- https://github.com/topics/design-skill — Find design and visual QA skills.
+- https://github.com/topics/design-skills — Find design and frontend skills.
+- https://github.com/topics/social-media-api — Compare social API tools.
+- https://github.com/topics/social-media-management — Compare workflow and
+  campaign management tools.
+
+HANDOFF BETWEEN COMPUTERS
+Update this file for lasting decisions and shared-skill changes. Update the
+brand's dated context for product facts and its campaign plan for progress,
+published links and pending actions. Keep short entries with date and path.
+Read the latest Git checkout before continuing. Keep account credentials,
+tokens and personal data out of Git. Review internal reports before sharing.
+Shared skills travel with the workspace. Read them from the root index.
+
+2026-12-03: Standardized six brands and 11 channels. Added shared platform,
+SEO/AdSense and editorial QA instructions. Existing assets and data retained.
+2026-12-04: Restarted the CTR Checker 30-Pin design sequence at the user’s request. The previous design batch was removed. Keep the new artwork in the owning brand’s pinterest/pins folder and show one actual image at a time in chat. The campaign metadata records design review, board proposals, and publication status separately.
+Review the brand's search exports, master context, Pinterest editorial and SEO/content skills.
+Present one design with the original logo, Pin title, description, alt text and exact destination.
+Use the original logo directly on each design, with no separate plate or color block behind the mark. Pinterest scheduling and publishing require the user’s authorization.
+Read skills/ctrchecker-pinterest/SKILL.md before resuming. Verify the live tool and the worked example before art direction.
+2026-12-04: Added the shared website and tool workflow above for all brands.
+2026-12-04: Installed the Luzikov SEO audit skill on this computer as $luzikov-seo. Source: https://github.com/Luzikov/codex-seo-skill at cdbf66bf55b5b2d6e18a6ae97f81133e3324238b. The workspace SEO workflow can use it for live site or codebase audits.
+2026-12-04: Installed Hursh Shah UI Design on this computer as $ui-design. Source: https://github.com/hursh-shah/codex-design-skill at 796166cdbe27b9aac6e069d1825b8c9d3b0b1582. Use for website or app frontend design, implementation and UI review.
+2026-12-04: Verified that all 13 installed KyleWhirl SEO SKILL.md files match https://github.com/kylewhirl/codex-seo at fe4ddec6836b3ccc148e36ecedaa31f24b369dae.
+2026-12-04: Installed $gws-shared, $gws-drive, $gws-docs and $gws-sheets from https://github.com/googleworkspace/cli at 8e945eed02a8230af122ec6247cc218d28c1f1ce. Live access requires a configured gws CLI and an authorized Google account.
+2026-12-04: Installed $integrate-social-sdk from https://github.com/opencoredev/social-sdk at f5973ca42467a6f829cac072aaed91b32317093e for future, explicitly authorized application integration. Ayrshare is a separate SDK option at https://github.com/ayrshare/social-media-api.
+2026-12-04: Stored the project skill packages in all-tools-social/skills for cross-computer handoff. Use the workspace index in AGENTS.md.

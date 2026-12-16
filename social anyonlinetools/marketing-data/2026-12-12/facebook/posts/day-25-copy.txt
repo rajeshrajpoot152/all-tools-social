@@ -1,0 +1,10 @@
+Vai enviar um print de comprovante, etiqueta de entrega ou conversa no WhatsApp ou redes sociais?
+
+Nunca deixe e-mails, telefones ou endereços expostos com pincel transparente. No Blur Text em Português:
+🔒 Cole a imagem com Ctrl+V e aplique tarja preta sólida, desfoque ou pixelação
+🖼️ A exportação via HTML5 Canvas remove automaticamente metadados EXIF e GPS ocultos
+💬 Também gera texto com spoiler para Discord (||...||) e Reddit (>!...!<)
+
+0 bytes enviados para servidores: https://anyonlinetools.com/pt/blur-text/
+
+#PrivacidadeDigital #CensurarPrint #BlurText #SegurançaDigital #AnyOnlineTools

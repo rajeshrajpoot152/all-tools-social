@@ -1,0 +1,8 @@
+Notice a slight buzz or rattle on your phone, smartwatch, or laptop speaker only at certain notes?
+
+Use our Speaker Cleaner's Rattle & Buzz Finder (20–250 Hz sub-bass sweep) or Manual Tone Generator (13 presets from 40 Hz to 20 kHz with Sine, Square, Triangle & Sawtooth waves) to test how your speaker behaves—all synthesized in real time via Web Audio API.
+
+Includes dedicated routing tips for Bottom speaker, Top earpiece, Both, Earbuds, Watch, and Laptop:
+https://anyonlinetools.com/speaker-cleaner/
+
+#AudioDiagnostics #ToneGenerator #SpeakerCleaner #TechTools #AnyOnlineTools

@@ -1,0 +1,34 @@
+Dropped Your Phone in Water or Bought a New Monitor? Two Browser Diagnostics You Should Run First
+
+Skip the uncooked rice bowl: how 165 Hz acoustic speaker sweeps and fullscreen pure-black OLED pixel tests work without installing apps.
+
+Two of the most urgent tech headaches happen away from your desk: water accidentally gets trapped inside your phone speaker grille, or a brand-new laptop, monitor, or OLED phone arrives and you only have a short return window to verify the display panel.
+
+Instead of downloading ad-heavy utility apps or guessing, modern browsers already include the Web Audio API, Fullscreen API, and Screen Wake Lock API to run both diagnostics cleanly.
+
+Part 1: Clearing Water and Lint From Phone Speakers Without Rice
+
+Putting a wet phone in uncooked rice is one of the most persistent tech myths—rice starch and fine dust can get lodged inside speaker meshes and charging ports, while doing very little for trapped surface tension inside acoustic chambers.
+
+In AnyOnlineTools Speaker Cleaner (https://anyonlinetools.com/speaker-cleaner/), pure uncompressed 0 LUFS oscillators are synthesized locally via the Web Audio API (avoiding the audio compression artifacts of streamed video clips):
+
+1. Disconnect Bluetooth earbuds or external speakers first.
+2. Turn your device media volume up to 100% and point the speaker grille downward.
+3. Run Water Ejection Mode (165 Hz resonance paired with a 155–175 Hz micro-cavitation sweep and rhythmic pulsing).
+4. If audio still sounds muffled from lint or dry dust, try Dust Agitation Sweep (150–1,200 Hz) or Muffled Audio Fix (250–3,800 Hz)—and verify both channels using the Left / Center / Right Stereo Balance diagnostic.
+
+Honest hardware boundary: Acoustic resonance helps dislodge water droplets and surface lint, but it cannot fix physically torn cones or blown speaker coils (which require hardware servicing). Never run full-volume sweeps while earbuds are inside your ears.
+
+Part 2: The 6-Point New or Used Display Inspection Checklist
+
+Whether you are unboxing a monitor or meeting a seller to inspect a used laptop or OLED smartphone, open Dead Pixel & Black Screen Test (https://anyonlinetools.com/dead-pixel-test/) in fullscreen:
+
+1. Check Backlight Bleed & OLED Uniformity: Switch to Pure Black (#000000) in a dim room to spot IPS edge bleed, then check 2% Near-Black and 5% OLED Gray (#0D0D0D) for vertical banding or tinting.
+2. Cycle Pure RGB & White Swatches: Inspect solid Red, Green, Blue, White, Cyan, Magenta, and Yellow panels with the 2-second auto-hiding cursor while Screen Wake Lock prevents the display from dimming.
+3. Classify Any Anomaly:
+   - Dead Pixel: Remains black across White, Red, Green, and Blue screens.
+   - Stuck Pixel: Locked on Red, Green, or Blue (the draggable RGB/static Stuck Pixel Flasher can help test recovery on lazy sub-pixels; confirm the photosensitive epilepsy safety prompt before running).
+   - Hot Pixel: Always bright White on Pure Black (#000000).
+4. Export Defect Telemetry: Use the built-in 2-Click Defect Identifier and ISO 13406-2 Warranty Defect Report Generator alongside policy notes for major display brands.
+
+Both diagnostics run 100% client-side with zero sign-up or installation at https://anyonlinetools.com/speaker-cleaner/ and https://anyonlinetools.com/dead-pixel-test/.

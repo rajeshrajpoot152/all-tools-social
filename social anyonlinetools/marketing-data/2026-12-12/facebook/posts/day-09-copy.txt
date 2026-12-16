@@ -1,0 +1,10 @@
+Need to generate 500 numbered test lines for a form QA check—or build a creative WhatsApp greeting in a Stair, Wave, or Diamond pattern?
+
+Our Online Text Repeater runs locally in browser RAM with zero server round-trips:
+🔁 Repeat text or emojis from 1 up to 100,000 times (with live Word, Char, Line & RAM stats)
+🔢 Toggle sequential line numbering, double spacing, or 8 separator options
+📐 Preview in a simulated chat bubble and export large outputs directly as a .txt file (so your phone clipboard never freezes)
+
+Try it free with zero login: https://anyonlinetools.com/text-repeater/
+
+#TextRepeater #QATesting #WhatsAppTricks #ProductivityTools #AnyOnlineTools

@@ -1,0 +1,11 @@
+Updating your Free Fire guild tags or matching duo nicknames for the new season?
+
+Instead of guessing whether symbols fit inside the 12-character guild/player cap:
+1. Pick a shared clan symbol from our 33-symbol palette (꧁ ꧂ 亗 ×͜× Ⓥ)
+2. Insert clean U+3164 invisible spacing between your tag and player name
+3. Style your profile signature with the live Hex Color Builder ([b][c][FFFF00]...)
+
+Test every squad name in seconds—free in your browser:
+https://anyonlinetools.com/free-fire-nickname-style/
+
+#FreeFireClan #FreeFireDuo #BGMI #GamingCommunity #AnyOnlineTools

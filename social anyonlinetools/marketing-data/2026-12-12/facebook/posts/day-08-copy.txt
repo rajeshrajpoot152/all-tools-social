@@ -1,0 +1,10 @@
+Spotted a strange tiny dot on your monitor, laptop, or smartphone screen? Before assuming the panel is ruined, figure out which type it is:
+
+⚫ Dead Pixel — Stays black on White, Red, Green, and Blue screens (transistor doesn't receive power)
+🔴 Stuck Pixel — Frozen on Red, Green, or Blue (sub-pixel is stuck; rapid RGB/static cycling can sometimes help unstick lazy sub-pixels)
+⚪ Hot Pixel — Always bright White against a Pure Black (#000000) screen
+
+Our Dead Pixel & Black Screen Test includes a 2-Click Defect Identifier, draggable Stuck Pixel Flasher (with photosensitive epilepsy safety warning), and ISO 13406-2 RMA report export:
+https://anyonlinetools.com/dead-pixel-test/
+
+#DeadPixel #StuckPixel #MonitorTest #TechTips #AnyOnlineTools

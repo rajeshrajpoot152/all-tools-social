@@ -1,0 +1,10 @@
+Ever pasted an "invisible space" into WhatsApp, Instagram, or a game nickname—and watched the app strip it right back out?
+
+Different apps filter different Unicode blocks. That's why Blank Text Generator gives you 5 targeted 1-click presets plus a 25-entry Unicode Whitespace Directory:
+• Braille Pattern Blank (U+2800) for WhatsApp & Instagram bio formatting
+• Hangul Filler (U+3164) & Halfwidth (U+FFA0) via our Gamer Name Space Swapper
+• Zero-Width Detector & Cleaner tab to inspect hidden characters in copied text
+
+Free, client-side, and zero ads/signups: https://anyonlinetools.com/blank-text/
+
+#Unicode #BlankText #WhatsAppBio #DiscordTips #AnyOnlineTools

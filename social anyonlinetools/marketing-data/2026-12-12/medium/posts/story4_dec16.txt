@@ -1,0 +1,27 @@
+Hidden Zero-Width Characters in Copied Text: How U+200B, U+2800, and U+3164 Actually Work
+
+From invisible tracking watermarks in copied text to why blank WhatsApp messages and gaming clan spaces behave differently across platforms.
+
+Have you ever copied a short paragraph from a web page or AI assistant, pasted it into a code editor or form field, and watched a validation check fail for no visible reason? Or wondered why pressing the Spacebar in a WhatsApp message or gaming profile gets stripped, while other accounts display clean blank gaps?
+
+The culprit in both cases is invisible Unicode—specifically zero-width and filler characters that look identical to empty air on screen but carry distinct code points in memory.
+
+1. Zero-Width Space (U+200B): The Invisible String Breaker
+U+200B (Zero Width Space) occupies zero horizontal pixels. In web typography, it tells browsers where a long URL or unbroken string is allowed to wrap. Outside typography, however, it shows up in two unexpected places:
+- Invisible copy-paste artifacts and tracking watermarks: Some editors, rich-text widgets, and text-generation workflows insert U+200B or U+FEFF (Zero Width No-Break Space) between words or sentences.
+- Broken URLs, JSON, and form validation: A single stray U+200B inside an email address, API key, or slug makes two visually identical strings fail equality checks.
+
+2. Braille Pattern Blank (U+2800) vs. Hangul Filler (U+3164)
+Unlike U+200B, which has zero width, messaging apps and games often strip standard ASCII spaces (U+0020) when they appear alone or at the start of a line. That is why two different Unicode blocks are commonly used for intentional spacing:
+- Braille Pattern Blank (U+2800): Treated as a visible symbol by many social platforms (WhatsApp, Instagram, TikTok) while rendering as an empty cell—useful for clean line breaks in bios or sending a blank message.
+- Hangul Filler (U+3164) and Halfwidth Hangul Filler (U+FFA0): Classified under Hangul script letters rather than whitespace, so certain games and chat platforms preserve them in nicknames or clan tags where normal spaces are rejected.
+
+3. How to Inspect, Clean, and Generate Invisible Characters Locally
+Because pasting unknown text into random online "text cleaner" sites can expose sensitive drafts, API keys, or private messages to third-party servers, you can inspect and clean everything locally in browser memory.
+
+Using AnyOnlineTools Blank Text & Zero-Width Detector (https://anyonlinetools.com/blank-text/):
+- Zero-Width Detector & Cleaner tab: Paste any copied snippet to highlight hidden U+200B, U+200C, U+200D, and U+FEFF characters in-place and strip them with one click.
+- Blank Text & Gamer Space tools: Copy verified U+2800, U+3164, U+FFA0, U+200B, or U+00A0 presets, build 2D spacing grids, or swap standard spaces in gaming names before pasting into a profile.
+- Pairing with character-limit checks: If you are formatting a battle-royale nickname with invisible clan spacing, check the exact character budget first in the Free Fire Nickname Style tool (https://anyonlinetools.com/free-fire-nickname-style/) so your name is not truncated after spending diamonds.
+
+All processing runs 100% client-side in your browser with zero server uploads, no account sign-up, and support for 26 languages at https://anyonlinetools.com/blank-text/.

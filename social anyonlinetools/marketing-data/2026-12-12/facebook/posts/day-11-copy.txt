@@ -1,0 +1,12 @@
+Not sure if your phone earpiece, AirPods, or laptop speakers are muffled by dust—or if the Left and Right channels are imbalanced?
+
+Our browser-based Speaker Cleaner gives you 6 specialized Web Audio API modes without downloading any ad-heavy app:
+🎧 AirPods & Wireless Earbuds gentle sine sweep (65–741 Hz)
+🔊 Muffled / Low Volume Fix (250–3,800 Hz) & Dust Agitation Sweep (150–1,200 Hz)
+🎚️ Left / Center / Right Stereo Balance & Polarity Diagnostic + live waveform visualizer
+
+Remember to set volume safely when testing earbuds in-hand (never in-ear during cleaning sweeps!).
+
+Open Speaker Cleaner: https://anyonlinetools.com/speaker-cleaner/
+
+#SpeakerCleaner #AirPodsTips #AudioTest #BrowserTools #AnyOnlineTools

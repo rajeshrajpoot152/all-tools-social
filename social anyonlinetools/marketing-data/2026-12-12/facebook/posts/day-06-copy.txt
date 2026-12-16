@@ -1,0 +1,9 @@
+Did you know copied text from AI outputs or websites often contains invisible zero-width characters (like U+200B) that silently break code, forms, or slug URLs?
+
+Blank Text Generator handles both sides in one free browser page:
+1. Copy verified invisible characters on demand: Braille Blank (U+2800) for WhatsApp/Instagram spacing, Hangul Filler (U+3164) for Free Fire/Discord, plus an Empty Message Tester sandbox
+2. Switch to the Zero-Width Detector & Cleaner tab to highlight and strip hidden invisible characters from any pasted text
+
+100% client-side, zero uploads: https://anyonlinetools.com/blank-text/
+
+#BlankText #InvisibleText #ZeroWidthSpace #Unicode #AnyOnlineTools

@@ -1,0 +1,9 @@
+Sharing holiday gift orders, movie/game spoilers, or bug screenshots online? Keep private info and spoilers hidden cleanly!
+
+In Blur Text, you get two tools side by side:
+1️⃣ Text Blur & Spoiler Studio: Generate Discord ||spoiler|| and Reddit >!spoiler!< syntax, scrambled/solid █ censor blocks, or copyable CSS filter: blur() & React Native snippets
+2️⃣ Screenshot Privacy Redactor: Paste any image with Ctrl+V, apply opaque black bars or 8-bit pixelation, and export a metadata-free PNG
+
+Zero signup, zero server uploads: https://anyonlinetools.com/blur-text/
+
+#BlurText #SpoilerTag #DiscordTips #PrivacyTools #AnyOnlineTools

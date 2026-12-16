@@ -1,0 +1,14 @@
+Looking for a fast, trustworthy browser toolkit you can install directly on desktop or mobile without logins, subscriptions, or server uploads?
+
+AnyOnlineTools gives you 7 verified utilities in one installable PWA across 26 languages:
+• Blur Text & Screenshot Redactor (solid black censor + EXIF/GPS strip)
+• Dead Pixel & Black Screen Test (OLED/IPS bleed + ISO 13406-2 report)
+• Speaker Cleaner (165 Hz water eject + AirPods & L/R stereo check)
+• Blank Text (U+2800 / U+3164 + Zero-Width U+200B Detector)
+• Stylish Text Generator (100+ Unicode fonts + Universal Safe mode)
+• Online Text Repeater (up to 100,000 repeats + .txt export)
+• Free Fire Nickname Style (live 12/14-char counters + hex bio builder)
+
+Explore & install free: https://anyonlinetools.com/
+
+#AnyOnlineTools #PWA #WebUtilities #PrivacyFirst #FreeOnlineTools

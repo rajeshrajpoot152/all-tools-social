@@ -1,0 +1,34 @@
+Why Translucent Screenshot Highlighters Leak Private Data (And How to Redact PII Safely)
+
+From brightness-recovery exploits to hidden EXIF and GPS tags—a practical guide to masking screenshots locally in your browser.
+
+Every day, people share screenshots of support tickets, bank receipts, shipping labels, and bug reports across WhatsApp, LinkedIn, Reddit, and GitHub. Most take ten seconds to scribble over an email address or phone number with their phone's built-in marker tool—and unknowingly leak two kinds of private data anyway.
+
+The Two Silent Leaks in Everyday Screenshots
+
+1. Translucent Markup Pens Can Be Reversed
+Default highlighter tools on mobile photo editors often apply 70%–95% opacity strokes rather than true pixel destruction. When a viewer downloads the image and raises brightness, exposure, and contrast, faint numerals and letters underneath the black stroke become legible again.
+
+2. Embedded EXIF and GPS Metadata Stays Attached
+When you upload raw screenshots or photos—or send them through random online "free blur" websites—two risks occur: third-party servers receive your unredacted image first, and original EXIF camera, device, timestamp, or GPS metadata can remain embedded inside the file.
+
+How Client-Side HTML5 Canvas Redaction Fixes Both Risks
+
+Using a client-side editor like AnyOnlineTools Blur Text & Screenshot Redactor (https://anyonlinetools.com/blur-text/), your image never leaves browser memory:
+
+Step 1: Paste or Capture Locally
+Press Ctrl+V directly from your clipboard, upload a file, or use desktop screen capture without creating an account.
+
+Step 2: Apply Destructive Opaque Masks
+Draw Solid Black Censor rectangles or circles (100% opaque pixel replacement), Gaussian Blur, or 8-bit Pixelation—or invert the mask with Spotlight mode to highlight only one safe region. Use the split Before/After slider and Ctrl+Z undo to verify nothing peeks through around the edges.
+
+Step 3: Export Clean PNG via HTML5 Canvas
+When you export the redacted image, HTML5 Canvas writes a fresh PNG bitmap from pixel data alone—automatically stripping original EXIF and GPS metadata before you ever attach the file to an email, Jira ticket, or social post.
+
+Bonus Tip: Text Spoilers and Hidden Tracking Characters
+
+What if you are sharing plain text rather than an image?
+- Inside the same Blur Text studio, you can generate copyable Discord ||spoiler|| and Reddit >!spoiler!< syntax, deterministic symbol scrambles, or CSS filter: blur() snippets for web mockups.
+- And if you copy text from public web pages or AI assistants before pasting into documents or URLs, run it through the Zero-Width Detector & Cleaner tab inside Blank Text Generator (https://anyonlinetools.com/blank-text/) to spot and strip invisible U+200B zero-width tracking characters.
+
+Privacy shouldn't require Photoshop or uploading sensitive customer tickets to unknown servers. Keep both tools bookmarked at https://anyonlinetools.com/blur-text/ and https://anyonlinetools.com/blank-text/.

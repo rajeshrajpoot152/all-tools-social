@@ -1,0 +1,12 @@
+Just unboxed a new laptop, monitor, or OLED phone—or inspecting a used display before buying?
+
+Run a full 6-point screen inspection directly in your browser before your return window closes:
+• Pure Black (#000000) & 5% OLED Gray (#0D0D0D) swatches to spot backlight bleed and uneven tint
+• Solid Red, Green, Blue, White, Cyan, Magenta & Yellow panels to catch dead, stuck, or hot sub-pixels
+• Built-in 2-Click Defect Identifier + ISO 13406-2 warranty checklist notes (Dell, Apple, Samsung, LG, ASUS, Lenovo, HP, Acer)
+
+No app install. Fullscreen mode with wake lock keeps your screen awake while you check.
+
+Test your screen now: https://anyonlinetools.com/dead-pixel-test/
+
+#DeadPixelTest #BlackScreenTest #MonitorCheck #OLED #HardwareQA #AnyOnlineTools

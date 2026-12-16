@@ -1,0 +1,1 @@
+AnyOnlineTools Dead Pixel and Black Screen Test graphic showing pure black, 5 percent OLED gray, and RGB inspection steps at https://anyonlinetools.com/dead-pixel-test/.

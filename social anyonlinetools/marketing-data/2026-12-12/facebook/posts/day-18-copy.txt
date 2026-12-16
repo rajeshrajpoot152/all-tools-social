@@ -1,0 +1,12 @@
+When support teams, e-commerce sellers, or creators share screenshots online, two leaks happen silently:
+1. Incomplete masking around emails, phone numbers, or order IDs
+2. Embedded camera/device metadata left inside raw image files
+
+With Blur Text & Screenshot Redactor:
+• Paste directly with Ctrl+V or upload a file
+• Apply solid black censor blocks, Gaussian blur, 8-bit pixelate, or Spotlight/Invert focus
+• Export via HTML5 Canvas—which writes a clean PNG without original EXIF/GPS metadata
+
+100% browser-based, $0 forever: https://anyonlinetools.com/blur-text/
+
+#DataPrivacy #SupportTeams #QATools #EXIF #AnyOnlineTools

@@ -1,0 +1,12 @@
+Quick privacy warning before you share a screenshot on WhatsApp, LinkedIn, or Reddit:
+
+Phone markup highlighter pens are often semi-transparent—anyone who boosts brightness and contrast can still read the email address or order ID underneath.
+
+Blur Text & Screenshot Redactor fixes this locally in your browser:
+1. Paste any screenshot directly with Ctrl+V (or upload / capture screen)
+2. Draw opaque Solid Black Censor blocks, Gaussian Blur, or 8-bit Pixelate masks—with Split Before/After compare
+3. Export a fresh PNG through HTML5 Canvas, automatically stripping embedded EXIF & GPS camera metadata
+
+0 bytes uploaded to any server: https://anyonlinetools.com/blur-text/
+
+#ScreenshotPrivacy #BlurText #CyberSecurity #EXIFRemoval #AnyOnlineTools

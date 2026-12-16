@@ -1,0 +1,1 @@
+AnyOnlineTools offline PWA overview graphic summarizing all 7 client-side browser tools across 26 languages at https://anyonlinetools.com/.
